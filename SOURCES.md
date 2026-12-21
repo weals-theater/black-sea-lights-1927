@@ -21,3 +21,7 @@ The reading of the hour at A2 is provisional because the digit resembles a lette
 - **D1927.** [P. A. Dvoychenko’s account of the 1927 earthquakes](https://krimoved-library.ru/books/chernomorskie-zemletryaseniya-1927-goda-i-sudbi-krima8.html). Russian digital edition. It distinguishes an unusual sunset from the earthquake later that night and discusses timekeeping. Its clock references cannot automatically be assigned to the three-place list.
 
 Only P1928 contributes rows to the current computation. No original station logs have been authenticated here. Explanations involving gases remain interpretations in the cited literature. The table cannot identify a substance.
+
+## CV1 · 21 December 2026
+
+The [passage register](studies/clock-variants/variants.csv) records exact labels and the [source notes](studies/clock-variants/sources.md) give the corresponding pages, links and limitations. The [P1928 register](studies/clock-variants/witnesses.csv) separates the nine rows from the surrounding reports. CV1 inspected the published images of K2025 pp. 36, 39 and 46. P1928 and the R2024 table still require image checks. The earlier inventory above is preserved as the record before CV1.
