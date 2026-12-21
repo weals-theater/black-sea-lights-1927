@@ -11,3 +11,4 @@ Add one dated entry per study. Preserve links to earlier plans and corrections. 
 | Study | Status | Plan | Result | Independent check |
 | --- | --- | --- | --- | --- |
 | 2026-12-21 · CV1 · One-minute variants | Exploratory, awaiting image review | [Plan](studies/clock-variants/plan.md) | [Findings](studies/clock-variants/result.md) | Second calculation on same seed, no independent station records |
+| 2026-12-21 · CV2 · Report dates and intervals | Exploratory, source gaps retained | [Plan](studies/dated-reports/plan.md) | [Findings](studies/dated-reports/result.md) | Separate source searches, chart image outstanding |
