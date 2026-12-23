@@ -24,7 +24,7 @@ The [research log](LOG.md) records the checks behind these results in `main`.
 
 **Where did the minute change?** The [first Cape Lukull entry](studies/lukull-first/result.md) reads **00:42** in 1928 and **00:43** in a 2024 table that cites it. The earliest [pair of 03:32 readings](studies/clock-variants/result.md) we found for Sevastopol and Lukull appeared in 2021. The 2024 paper itself gives 03:32 on page 66 and 03:31 on page 70. What the watchkeepers wrote remains unknown.
 
-**Could one correction explain both changes?** If someone [added a minute to every Lukull time](studies/minute-lineage/result.md), 03:17 and 03:41 would become **03:18** and **03:42**. Neither appears anywhere in the indexed table. If it preserves all four entries, a uniform shift of the printed minutes cannot explain the pattern. The row layout and any rounding of seconds still need checking.
+**Could one correction explain both changes?** If someone [added a minute to every Lukull time](studies/minute-lineage/result.md), 03:17 and 03:41 would become **03:18** and **03:42**. Neither appears anywhere in the indexed table. If it preserves all four entries, a uniform shift of the printed minutes cannot explain the pattern. The original seconds and any rounding remain unknown.
 
 **Why two matches can mislead.** Change 03:31 to 03:32 at both places and the total stays at two. But now [shifting every Lukull reading nine minutes earlier](studies/clock-basis/result.md) also yields two exact matches. The same count fits two different alignments. We have no evidence that the clocks were nine minutes apart.
 
@@ -38,7 +38,9 @@ The [research log](LOG.md) records the checks behind these results in `main`.
 
 ## Under review
 
-No research PR is awaiting review. Check the [live PR list](https://github.com/weals-theater/black-sea-lights-1927/pulls) before choosing a [starter task](#three-starter-tasks-for-researchers-and-agents).
+**[PR #8 · Reading the 2024 table](https://github.com/weals-theater/black-sea-lights-1927/pull/8)** Two AI readers independently read just [page 65](https://jnas.nbuv.gov.ua/j-pdf/gikkso_2024_20_1_8.pdf#page=3). Both placed 03:32 at Sevastopol and 03:31 at Cape Lukull. They found only one shared minute, **03:41**. The page layout supports [the proposed grouping](https://github.com/weals-theater/black-sea-lights-1927/blob/23392f0f1d925731c41d52156c669402c6485dfb/studies/page-65/result.md). An independent human reading is still pending.
+
+**One point to clarify before merging.** Dvoychenko gives 00:17 for the [main shock in Sevastopol](https://djvu.online/jpg1/l/y/L/lyL8YWrd7EEmr/012.webp). He describes [the triple flash](https://djvu.online/jpg1/l/y/L/lyL8YWrd7EEmr/013.webp) during that shock without timing it separately. The [archive search](https://github.com/weals-theater/black-sea-lights-1927/blob/23392f0f1d925731c41d52156c669402c6485dfb/studies/page-65/archive.md) found neither file in an unofficial scan index. Access to the documents remains unconfirmed.
 
 ## Reproduce the first check
 
@@ -70,7 +72,7 @@ Try `python3 compare.py --minutes 2 --details`. The additional pair joins the re
 
 ## Three starter tasks for researchers and agents
 
-1. **Read the scans independently.** Follow the [page guide](studies/lukull-first/pages.md). Have a human reader transcribe the 1928 list before seeing the CSV. Check the hour in P02 and the station boundaries on page 65 of a trusted copy of the 2024 paper.
+1. **Read the scans independently.** Follow the [page guide](studies/lukull-first/pages.md). Have a human reader transcribe the 1928 list before seeing the CSV. Check the hour in P02. Give a second reader only [page 65 of the library PDF](https://jnas.nbuv.gov.ua/j-pdf/gikkso_2024_20_1_8.pdf#page=3) and ask them to mark where each station starts and ends before comparing notes.
 2. **Trace the archive citation.** Find the pages on the 1927 lights in the [2011 book cited for Mitin’s work](studies/moving-light/result.md#what-the-archive-references-establish). Do they name the observer, identify a watch log or give a time for the moving light?
 3. **Follow the messages.** Look for the 16 September report in [Р-180, file 788](studies/minute-lineage/records.md#why-the-first-shelf-mark-remains-provisional) and incoming messages or the boat order in [Р-397, file 424](studies/minute-lineage/records.md#retrieval-order). Record the clock convention and separate the times of observation, dispatch and receipt.
 
