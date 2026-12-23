@@ -38,9 +38,9 @@ The [research log](LOG.md) records the checks behind these results in `main`.
 
 ## Under review
 
-**[PR #8 · Which minute belongs to which station?](https://github.com/weals-theater/black-sea-lights-1927/pull/8)** The [library copy of the 2024 table](https://jnas.nbuv.gov.ua/j-pdf/gikkso_2024_20_1_8.pdf#page=3) has the same SHA-256 as the earlier PDF. The [proposed reading](studies/page-65/result.md) puts **03:32 at Sevastopol** and **03:31 at Cape Lukull**. Only **03:41** appears at both places. An independent reader still needs to check the station boundaries and the descriptions that span several lines.
+**[PR #8 · Which minute belongs to each station?](https://github.com/weals-theater/black-sea-lights-1927/pull/8)** Two AI readers independently examined just [page 65 of the library copy](https://jnas.nbuv.gov.ua/j-pdf/gikkso_2024_20_1_8.pdf#page=3). Both read 03:32 at Sevastopol and 03:31 at Cape Lukull. Only **03:41** appears at both places. The [revised study](https://github.com/weals-theater/black-sea-lights-1927/blob/cecca960796c4d6ddb58de4d9507b0aac72b923e/studies/page-65/result.md) is open for human review.
 
-The [archive access check](studies/page-65/archive.md) found neither naval file in an unofficial index of scans available online. The 128 listed files from Р-397 belong to inventory 3. The headquarters journal is in inventory 1. Whether the archive can supply scans remains open.
+**What the times describe.** Dvoychenko gives **00:17** for the [main shock in Sevastopol](https://djvu.online/jpg1/l/y/L/lyL8YWrd7EEmr/012.webp). He describes [the triple flash](https://djvu.online/jpg1/l/y/L/lyL8YWrd7EEmr/013.webp) without timing it separately. The 2024 paper dates the strongest shock to [22:25 on 11 September](https://github.com/weals-theater/black-sea-lights-1927/blob/cecca960796c4d6ddb58de4d9507b0aac72b923e/studies/page-65/result.md#the-time-of-the-main-shock). The [boat’s departure](https://djvu.online/jpg1/b/G/O/bGODRDvPAfOy6/014.webp) was at **05:00 on 12 September**. Access to [the two naval files](https://github.com/weals-theater/black-sea-lights-1927/blob/cecca960796c4d6ddb58de4d9507b0aac72b923e/studies/page-65/archive.md) remains unconfirmed.
 
 ## Reproduce the first check
 
