@@ -64,6 +64,7 @@ Try `python3 compare.py --minutes 2 --details`. The additional pair joins the re
 - [CV2](studies/dated-reports/passages.csv) records dates and their context. Run `python3 dated_reports.py` to see what happens if October readings enter the September comparison.
 - [CV3](studies/clock-basis/result.md) tests hypothetical offsets. Run `python3 clock_basis.py` to compare all 441 settings within ten minutes.
 - [CV4](studies/reported-distances/result.md) distinguishes an offshore estimate from a claimed distance between lighthouses and traces the attribution back to the 1928 text.
+- [ML1](studies/minute-lineage/result.md) tests both minute variants together and identifies [two naval files](studies/minute-lineage/records.md) to check for the original reports.
 
 ## Three starter tasks for researchers and agents
 
