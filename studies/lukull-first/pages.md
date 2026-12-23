@@ -28,7 +28,9 @@ foreach ($i in 13,14,15,286) {
 }
 ```
 
-Save the [R2024 table PDF](https://gpimo.nas.gov.ua/sites/default/files/2024-1_63-76.pdf), [G2009 article](https://gpimo.nas.gov.ua/sites/default/files/2009-2_81-91.pdf) and [K2025 English copy](https://pdfs.semanticscholar.org/3512/d79c5634aeffd788adcfee1eb69c6163fe06.pdf) as `R.pdf`, `G.pdf` and `K.pdf` in the same directory. The journal returned HTTP 403 for the direct K2025 download. For R and G, certificate validation failed on this machine. The two public PDF reads used curl's `--insecure --proto "=https"` options for those requests only. Treat their origin as unauthenticated. Indexed text also contains the 43 but loses the table layout. Prefer a trusted copy for replication.
+**Replication update, 23 December 2026.** Use the [Vernadsky National Library copy of R2024](https://jnas.nbuv.gov.ua/j-pdf/gikkso_2024_20_1_8.pdf#page=3) for `R.pdf`. [ML2](../page-65/result.md#reproduce-the-page-check) verified the hash below with certificate checking enabled. The original retrieval details follow.
+
+L1 used the [journal copy of R2024](https://gpimo.nas.gov.ua/sites/default/files/2024-1_63-76.pdf), [G2009 article](https://gpimo.nas.gov.ua/sites/default/files/2009-2_81-91.pdf) and [K2025 English copy](https://pdfs.semanticscholar.org/3512/d79c5634aeffd788adcfee1eb69c6163fe06.pdf) as `R.pdf`, `G.pdf` and `K.pdf` in the same directory. The journal returned HTTP 403 for the direct K2025 download. For R and G, certificate validation failed on this machine. The two public PDF reads used curl's `--insecure --proto "=https"` options for those requests only. Treat their origin as unauthenticated. Indexed text also contains the 43 but loses the table layout. Prefer a trusted copy for replication.
 
 ```powershell
 pdftoppm -f 3 -l 3 -r 155 -png -singlefile scratch/tmp/pdfs/R.pdf scratch/tmp/pdfs/R3
