@@ -69,7 +69,9 @@ Read AGENTS.md and run the repository's $autoresearch skill from
 .agents/skills/autoresearch/SKILL.md. If needed, read it as instructions.
 
 Choose one unresolved report of lights over the Black Sea in 1927.
-Check LOG.md, SOURCES.md, the study registers, open issues and PRs first.
+Check LOG.md, SOURCES.md and the study registers first. Check open issues
+and pull requests separately. If offline, use the local evidence, list
+what you could not check and flag possible overlap for later review.
 Name the closest study, the evidence you share and what could change
 its conclusion. Avoid duplicates unless you can test a rival explanation,
 correct an error, independently reproduce a result or bring new evidence.
