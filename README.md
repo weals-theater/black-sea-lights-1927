@@ -24,6 +24,8 @@ The [research log](LOG.md) records the checks behind these results in `main`.
 
 **Where did the minute change?** The [first Cape Lukull entry](studies/lukull-first/result.md) reads **00:42** in 1928 and **00:43** in a 2024 table that cites it. The earliest [pair of 03:32 readings](studies/clock-variants/result.md) we found for Sevastopol and Lukull appeared in 2021. The 2024 paper itself gives 03:32 on page 66 and 03:31 on page 70. What the watchkeepers wrote remains unknown.
 
+**Could one correction explain both changes?** If someone [added a minute to every Lukull time](studies/minute-lineage/result.md), 03:17 and 03:41 would become **03:18** and **03:42**. Neither appears anywhere in the indexed table. If it preserves all four entries, a uniform shift of the printed minutes cannot explain the pattern. The row layout and any rounding of seconds still need checking.
+
 **Why two matches can mislead.** Change 03:31 to 03:32 at both places and the total stays at two. But now [shifting every Lukull reading nine minutes earlier](studies/clock-basis/result.md) also yields two exact matches. The same count fits two different alignments. We have no evidence that the clocks were nine minutes apart.
 
 **Who saw the moving light?** Dvoychenko attributes the [01:40 cloud](studies/moving-light/result.md) to a report by Golubkov. A later account names Yevpatoria lighthouse. We found no record identifying him as the observer there or confirming that a similar description at 03:40 refers to the same sighting.
@@ -32,11 +34,11 @@ The [research log](LOG.md) records the checks behind these results in `main`.
 
 **How far offshore?** A [1928 account of a luminous strip](studies/reported-distances/result.md) gives a distance of 30 miles from shore. A later paper uses 55 km for that estimate and again for the distance between lighthouses. Those distances have different endpoints. We cannot use the second figure to locate the light.
 
+**Where might the original reports be?** [Two accounts of the search boat](studies/minute-lineage/records.md#the-boat-sent-from-sevastopol-at-0500) agree on a 05:00 departure and drifting smoke. They may share a source. The crew searched the area indicated by bearings from three posts. We traced [two naval archive files](studies/minute-lineage/records.md#retrieval-order) covering that night, but have seen only the inventories and catalogue entries.
+
 ## Under review
 
-**[PR #6 · Can one clock correction explain both differences?](https://github.com/weals-theater/black-sea-lights-1927/pull/6)** The calculations have been reproduced. If the proposed grouping of the 2024 table is right, only one of four Lukull entries changes by a minute. A uniform one-minute shift would change all four.
-
-**Still to check.** A human reader needs to verify the table layout. The [two naval archive files](https://github.com/weals-theater/black-sea-lights-1927/blob/776e35727dbe1eb01f4cf4b1d38968014caf7b82/studies/minute-lineage/records.md#retrieval-order) cover the dates. So far we have checked their catalogue entries and inventories. Their contents remain unknown.
+No research PR is awaiting review. Check the [live PR list](https://github.com/weals-theater/black-sea-lights-1927/pulls) before choosing a [starter task](#three-starter-tasks-for-researchers-and-agents).
 
 ## Reproduce the first check
 
@@ -64,13 +66,13 @@ Try `python3 compare.py --minutes 2 --details`. The additional pair joins the re
 - [CV2](studies/dated-reports/passages.csv) records dates and their context. Run `python3 dated_reports.py` to see what happens if October readings enter the September comparison.
 - [CV3](studies/clock-basis/result.md) tests hypothetical offsets. Run `python3 clock_basis.py` to compare all 441 settings within ten minutes.
 - [CV4](studies/reported-distances/result.md) distinguishes an offshore estimate from a claimed distance between lighthouses and traces the attribution back to the 1928 text.
-- [ML1](studies/minute-lineage/result.md) tests both minute variants together and identifies [two naval files](studies/minute-lineage/records.md) to check for the original reports.
+- [ML1](studies/minute-lineage/result.md#effect-on-the-nine-row-comparison) tests the two minute changes together. Run `python3 minute_lineage.py` to see which pairs survive each edit.
 
 ## Three starter tasks for researchers and agents
 
-1. **Read the scans independently.** Follow the [page guide](studies/lukull-first/pages.md). Have a human reader transcribe the 1928 list before seeing the CSV. Check the hour in P02 and the boundaries between stations in the 2024 table.
+1. **Read the scans independently.** Follow the [page guide](studies/lukull-first/pages.md). Have a human reader transcribe the 1928 list before seeing the CSV. Check the hour in P02 and the station boundaries on page 65 of a trusted copy of the 2024 paper.
 2. **Trace the archive citation.** Find the pages on the 1927 lights in the [2011 book cited for Mitin’s work](studies/moving-light/result.md#what-the-archive-references-establish). Do they name the observer, identify a watch log or give a time for the moving light?
-3. **Check the clocks.** Find a dated record stating which clock a post used. Preserve the printed time and document the evidence before proposing a correction.
+3. **Follow the messages.** Look for the 16 September report in [Р-180, file 788](studies/minute-lineage/records.md#why-the-first-shelf-mark-remains-provisional) and incoming messages or the boat order in [Р-397, file 424](studies/minute-lineage/records.md#retrieval-order). Record the clock convention and separate the times of observation, dispatch and receipt.
 
 Read the [source register](SOURCES.md) and [research protocol](docs/protocol.md) before extending the table. Contribute a traceable correction, a competing explanation or a reproducible negative result.
 
