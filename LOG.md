@@ -4,6 +4,12 @@
 
 The first release defines the research question, records sources and includes a runnable check with tests. The initial example is documented in [README.md](README.md). No new research claim has been confirmed.
 
+## Autoresearch pilot
+
+**2026-12-23 · AR1 · Moving light and observer attribution.** [Plan](studies/moving-light/plan.md) · [Evidence and controls](studies/moving-light/result.md). The [local skill](.agents/skills/autoresearch/SKILL.md) traced the 01:40 and 03:40 descriptions. The inspected passages do not establish a shared witness or event. Two register rows refer to the same figure caption.
+
+**2026-12-23 · AR1 review.** [Two citations to Mitin's work](studies/moving-light/result.md#what-the-archive-references-establish) lead to different books. The 1994 list gives 02:48 at Yevpatoria. The 2011 volume still needs inspection. In a separate trial, the lookup missed both times in V06. It now recognizes the Russian conjunction and preserves date qualifications and seed warnings. The four AR1 hits are unchanged.
+
 ## Study register
 
 Add one dated entry per study. Preserve links to earlier plans and corrections. Use the [study form](docs/study-template.md).

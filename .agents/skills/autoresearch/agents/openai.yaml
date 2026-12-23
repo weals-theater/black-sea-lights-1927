@@ -1,0 +1,4 @@
+interface:
+  display_name: "Black Sea Lights Autoresearch"
+  short_description: "Trace a 1927 report and test a competing explanation"
+  default_prompt: "Use $autoresearch to check one unresolved Black Sea Lights 1927 claim against the earliest sources you can inspect and return a local evidence report."

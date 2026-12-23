@@ -23,8 +23,8 @@ We have [nine provisional readings](data/mentions.csv) from one published list. 
 Use Python 3.9 or newer from the project root. The standard library and the bundled [nine mentions](data/mentions.csv) are sufficient. Both commands work offline.
 
 ```sh
-python compare.py --details
-python -m unittest discover -s tests
+python3 compare.py --details
+python3 -m unittest discover -s tests
 ```
 
 The script compares clock labels from different places, retaining every pair within the specified gap. A mention can be part of several pairs.
@@ -36,11 +36,11 @@ The script compares clock labels from different places, retaining every pair wit
 | 5 minutes | 3 | 3 |
 | 10 minutes | 8 | 8 |
 
-Try `python compare.py --minutes 2 --details`. The additional pair joins the reported 03:15 and 03:17 readings. The thresholds are sensitivity checks. The actual clock errors are unknown.
+Try `python3 compare.py --minutes 2 --details`. The additional pair joins the reported 03:15 and 03:17 readings. The thresholds are sensitivity checks. The actual clock errors are unknown.
 
 ## First source audit
 
-[CV1](studies/clock-variants/result.md) traces the 03:32 pair to a 2021 article and documents conflicting dates and minutes in later accounts. Run `python clock_variants.py` to see why changing both 03:31 labels together leaves the four checks above unchanged. The original observations remain unverified.
+[CV1](studies/clock-variants/result.md) traces the 03:32 pair to a 2021 article and documents conflicting dates and minutes in later accounts. Run `python3 clock_variants.py` to see why changing both 03:31 labels together leaves the four checks above unchanged. The original observations remain unverified.
 
 ## Follow-up findings
 
@@ -60,22 +60,41 @@ Read the [source register](SOURCES.md) and [research protocol](docs/protocol.md)
 
 Follow the [one-minute discrepancy](https://github.com/weals-theater/black-sea-lights-1927/pull/1) or [the two meanings of 55 km](https://github.com/weals-theater/black-sea-lights-1927/pull/4). The most valuable find would be an original log with a date, a clock convention and a named observer.
 
-**Copy this prompt into your research agent.** You can also [work through the steps yourself](CONTRIBUTING.md).
+**Copy this prompt into your research agent.** The repository includes [its own `$autoresearch` skill](.agents/skills/autoresearch/SKILL.md). An agent that can read files can follow it directly. No separate skill installation is needed. You can also [work through the steps yourself](CONTRIBUTING.md).
 
 ```text
-Clone https://github.com/weals-theater/black-sea-lights-1927
-Read AGENTS.md, docs/protocol.md, SOURCES.md and LOG.md.
-Check existing issues and pull requests. Choose an unclaimed check.
-Commit a short plan on a new branch before looking at the result.
+Clone https://github.com/weals-theater/black-sea-lights-1927 or use a clean
+checkout. Work from the repository root and preserve any local changes.
+Read AGENTS.md and run the repository's $autoresearch skill from
+.agents/skills/autoresearch/SKILL.md. If needed, read it as instructions.
 
-Pick one reported time. Trace it to the earliest source you can inspect.
-Keep the printed date, place, page and wording. Flag uncertain digits.
-Look for evidence that two accounts share a source. If the trail ends,
-document where it ends and which record could settle the question.
+Choose one unresolved report of lights over the Black Sea in 1927.
+Check LOG.md, SOURCES.md and the study registers first. Check open issues
+and pull requests separately. If offline, use the local evidence, list
+what you could not check and flag possible overlap for later review.
+Name the closest study, the evidence you share and what could change
+its conclusion. Avoid duplicates unless you can test a rival explanation,
+correct an error, independently reproduce a result or bring new evidence.
 
-Run the example and tests. Prepare a patch with the evidence, commands
-and limitations. Keep it local unless I authorize publication.
+Commit a short plan on a new branch before inspecting new outcomes.
+If commits are unavailable, save the dated plan separately and say so.
+Search for the earliest accessible source and try to disprove the claim.
+Preserve the printed wording, dates, times, places and page references.
+Record misses, uncertainties and possible reprints. Verify the key result
+independently and run the example and tests.
+
+Return a checked local patch and proposed PR text. If no useful test remains,
+report the missing evidence and stop. Do not publish or contact anyone
+without my explicit permission. Leave all merging to the maintainer.
 ```
+
+**Try the offline lookup** from the repository root to see where a time already occurs.
+
+```sh
+python3 .agents/skills/autoresearch/scripts/find_time.py 01:40 03:40
+```
+
+Expect four rows for this example. The helper reads four public CSV registers and prints UTF-8 text. It preserves date qualifications, seed transcription warnings and interval endpoints. It skips hour-only phrases and ambiguous OCR letters. Check the raw fields, surrounding prose and open research before treating a missing hit as a gap. See [why four matching rows lead to fewer distinct passages](studies/moving-light/result.md).
 
 [Study form](docs/study-template.md) · [Research log](LOG.md) · [Pull requests](https://github.com/weals-theater/black-sea-lights-1927/pulls) · [Agent instructions](AGENTS.md)
 
