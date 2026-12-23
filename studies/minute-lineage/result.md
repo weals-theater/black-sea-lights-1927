@@ -19,7 +19,9 @@ ML1 · 23 December 2026 · [Exploratory plan](plan.md) · [Archive search](recor
 
 The table renders times as HH:MM. See [CV1 entries V01–04, V12–15, V17 and V19](../clock-variants/variants.csv) and [L1's first-minute readings](../lukull-first/result.md) for the original forms. ML1 checked images of P1928 and B1994. The earlier review status in the registers is preserved.
 
-**Layout limitation.** The indexed text of R2024 p. 65 preserves the sequence of times but separates it from the places and descriptions. [L1's two readers](../lukull-first/pages.md) used the same page image from a PDF obtained without certificate verification. We could not independently verify the row boundaries against a trusted page image. That check is still needed before assigning individual times or dimensions to posts.
+**Layout limitation in the original ML1 check.** The indexed text of R2024 p. 65 preserves the sequence of times but separates it from the places and descriptions. [L1's two readers](../lukull-first/pages.md) used the same page image from a PDF obtained without certificate verification. We could not independently verify the row boundaries against a trusted page image.
+
+**Follow-up, 23 December 2026.** [ML2](../page-65/result.md) checked the [library copy](https://jnas.nbuv.gov.ua/j-pdf/gikkso_2024_20_1_8.pdf#page=3) against L1’s hash and read the station blocks. The two changes line up with P02 and P04 in the comparison below. The layout still leaves individual dimensions uncertain. See also the [check for online scans of the naval files](../page-65/archive.md).
 
 **Cross-check during review.** Suppose the table kept all four Lukull entries and added exactly one minute to each printed label. The expected sequence would be 00:43, 03:18, 03:32 and 03:42. Search the entire time column on [p. 65](https://gpimo.nas.gov.ua/sites/default/files/2024-1_63-76.pdf#page=3), including entries for other posts. Neither 03:18 nor 03:42 appears in the indexed text. This check needs no assignment of rows to posts, but it assumes the extraction preserved all the labels. It cannot exclude omissions, a different source list or rounding of unprinted seconds.
 
