@@ -25,3 +25,15 @@ Only P1928 contributes rows to the current computation. No original station logs
 ## CV1 · 21 December 2026
 
 The [passage register](studies/clock-variants/variants.csv) records exact labels and the [source notes](studies/clock-variants/sources.md) give the corresponding pages, links and limitations. The [P1928 register](studies/clock-variants/witnesses.csv) separates the nine rows from the surrounding reports. CV1 inspected the published images of K2025 pp. 36, 39 and 46. P1928 and the R2024 table still require image checks. The earlier inventory above is preserved as the record before CV1.
+
+## CV2 · 21 December 2026
+
+[CV2 source notes](studies/dated-reports/sources.md) add the 2014 conference abstract, chart and edition leads, October counterexamples, and links to each passage family. The [ledger](studies/dated-reports/passages.csv) records the distinction between a date in a sentence and a date inherited from a caption. No new observation was added to the seed.
+
+## CV3 · 21 December 2026
+
+[Clock evidence and archival leads](studies/clock-basis/sources.md) distinguish civil rules, seismic times, tide charts and the printed Lukull descriptions. The desk review identifies fond R-41 as an acquisition target. No recorded clock was corrected.
+
+## CV4 · 21 December 2026
+
+[Distance passages](studies/reported-distances/sources.md) add S. P. Popov's separate 1928 article, the 1969 chapter check, two EMBLAS editions, unit and geographic references and a clarification of the CV1 G2009 timing note.
