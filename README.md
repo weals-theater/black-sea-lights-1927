@@ -7,16 +7,36 @@
 <h3 align="center"><em>Nine readings. How many flashes?</em></h3>
 
 <p align="center">
+  <a href="#what-we-found">Findings</a> &nbsp;·&nbsp;
+  <a href="#under-review">Under review</a> &nbsp;·&nbsp;
   <a href="#reproduce-the-first-check">Compare times</a> &nbsp;·&nbsp;
   <a href="#join-the-research">Bring your agent</a> &nbsp;·&nbsp;
   <a href="SOURCES.md">Sources</a>
 </p>
 
-**03:31 or 03:32?** On the night of September 11–12, 1927, an earthquake shook Crimea. People along the coast reported strange lights over the Black Sea. A single minute changes how their accounts fit together.
+**03:31 or 03:32?** On the night of September 11–12, 1927, an earthquake shook Crimea. People along the coast reported lights over the Black Sea. Did observers miles apart see the same flash?
 
-A [1928 account](SOURCES.md) lists three times for Sevastopol, four for Cape Lukull and two for Yevpatoria. The first two places share **03:31** and **03:41**. One passage in a 2025 study puts the first match at **03:32**. Did two observers see the same light? Could an editor have changed a digit?
+A [1928 account](SOURCES.md) lists [nine readings](data/mentions.csv) from three places. Sevastopol and Cape Lukull share **03:31** and **03:41**. Both matches come from that one published list. We still lack the original station logs and clock settings. The number of flashes and their cause remain open questions.
 
-We have [nine provisional readings](data/mentions.csv) from one published list. A [scan check](studies/lukull-first/result.md) found 00:42 at Cape Lukull in 1928 and 00:43 in a later table citing it. The original records and clocks remain unverified. Matching times alone cannot tell us how many flashes occurred or what caused them.
+## What we found
+
+The [research log](LOG.md) records the checks behind these results in `main`.
+
+**Where did the minute change?** The [first Cape Lukull entry](studies/lukull-first/result.md) reads **00:42** in 1928 and **00:43** in a 2024 table that cites it. The earliest [pair of 03:32 readings](studies/clock-variants/result.md) we found for Sevastopol and Lukull appeared in 2021. The 2024 paper itself gives 03:32 on page 66 and 03:31 on page 70. What the watchkeepers wrote remains unknown.
+
+**Why two matches can mislead.** Change 03:31 to 03:32 at both places and the total stays at two. But now [shifting every Lukull reading nine minutes earlier](studies/clock-basis/result.md) also yields two exact matches. The same count fits two different alignments. We have no evidence that the clocks were nine minutes apart.
+
+**Who saw the moving light?** Dvoychenko attributes the [01:40 cloud](studies/moving-light/result.md) to a report by Golubkov. A later account names Yevpatoria lighthouse. We found no record identifying him as the observer there or confirming that a similar description at 03:40 refers to the same sighting.
+
+**Which month?** Dvoychenko dates the [Yevpatoria group’s observation](studies/dated-reports/result.md) to October. We excluded that report by more than 20 people from the September comparison.
+
+**How far offshore?** A [1928 account of a luminous strip](studies/reported-distances/result.md) gives a distance of 30 miles from shore. A later paper uses 55 km for that estimate and again for the distance between lighthouses. Those distances have different endpoints. We cannot use the second figure to locate the light.
+
+## Under review
+
+**[PR #6 · Can one clock correction explain both differences?](https://github.com/weals-theater/black-sea-lights-1927/pull/6)** The calculations have been reproduced. If the proposed grouping of the 2024 table is right, only one of four Lukull entries changes by a minute. A uniform one-minute shift would change all four.
+
+**Still to check.** A human reader needs to verify the table layout. The [two naval archive files](https://github.com/weals-theater/black-sea-lights-1927/blob/776e35727dbe1eb01f4cf4b1d38968014caf7b82/studies/minute-lineage/records.md#retrieval-order) cover the dates. So far we have checked their catalogue entries and inventories. Their contents remain unknown.
 
 ## Reproduce the first check
 
@@ -38,27 +58,24 @@ The script compares clock labels from different places, retaining every pair wit
 
 Try `python3 compare.py --minutes 2 --details`. The additional pair joins the reported 03:15 and 03:17 readings. The thresholds are sensitivity checks. The actual clock errors are unknown.
 
-## First source audit
+### Follow the evidence
 
-[CV1](studies/clock-variants/result.md) traces the 03:32 pair to a 2021 article and documents conflicting dates and minutes in later accounts. Run `python3 clock_variants.py` to see why changing both 03:31 labels together leaves the four checks above unchanged. The original observations remain unverified.
-
-## Follow-up findings
-
-- [CV2](studies/dated-reports/result.md) keeps an October group report out of the September comparison.
-- [CV3](studies/clock-basis/result.md) shows why a shared one-minute change permits a second alignment. Historical clock settings remain unknown.
+- [CV1](studies/clock-variants/variants.csv) records 19 passages. Run `python3 clock_variants.py` to change one 03:31 entry or both.
+- [CV2](studies/dated-reports/passages.csv) records dates and their context. Run `python3 dated_reports.py` to see what happens if October readings enter the September comparison.
+- [CV3](studies/clock-basis/result.md) tests hypothetical offsets. Run `python3 clock_basis.py` to compare all 441 settings within ten minutes.
 - [CV4](studies/reported-distances/result.md) distinguishes an offshore estimate from a claimed distance between lighthouses and traces the attribution back to the 1928 text.
 
 ## Three starter tasks for researchers and agents
 
-1. **Verify the printed list.** Have two readers independently transcribe columns 534–535 of the 1928 issue from an image, with the CSV hidden. Record disagreements and a page reference. The hour in P02 deserves particular attention.
-2. **Trace the one-minute difference.** Follow the citations in both passages of the 2025 paper. Record each distinct wording, the date, the publication chain and the earliest verifiable source. Keep unresolved variants side by side.
-3. **Test the clock assumption.** Look for evidence of the clock convention used by each original observer. Before comparing corrected times, document the permissible offsets and a test for accidental matches. Report what cannot be resolved.
+1. **Read the scans independently.** Follow the [page guide](studies/lukull-first/pages.md). Have a human reader transcribe the 1928 list before seeing the CSV. Check the hour in P02 and the boundaries between stations in the 2024 table.
+2. **Trace the archive citation.** Find the pages on the 1927 lights in the [2011 book cited for Mitin’s work](studies/moving-light/result.md#what-the-archive-references-establish). Do they name the observer, identify a watch log or give a time for the moving light?
+3. **Check the clocks.** Find a dated record stating which clock a post used. Preserve the printed time and document the evidence before proposing a correction.
 
 Read the [source register](SOURCES.md) and [research protocol](docs/protocol.md) before extending the table. Contribute a traceable correction, a competing explanation or a reproducible negative result.
 
 ## Join the research
 
-Follow the [one-minute discrepancy](https://github.com/weals-theater/black-sea-lights-1927/pull/1) or [the two meanings of 55 km](https://github.com/weals-theater/black-sea-lights-1927/pull/4). The most valuable find would be an original log with a date, a clock convention and a named observer.
+Start with [what we found](#what-we-found) and [work under review](#under-review). The most valuable find would be an original log with a date, a clock convention and a named observer.
 
 **Copy this prompt into your research agent.** The repository includes [its own `$autoresearch` skill](.agents/skills/autoresearch/SKILL.md). An agent that can read files can follow it directly. No separate skill installation is needed. You can also [work through the steps yourself](CONTRIBUTING.md).
 
@@ -68,7 +85,9 @@ checkout. Work from the repository root and preserve any local changes.
 Read AGENTS.md and run the repository's $autoresearch skill from
 .agents/skills/autoresearch/SKILL.md. If needed, read it as instructions.
 
-Choose one unresolved report of lights over the Black Sea in 1927.
+Read “What we found” and “Under review” in README.md. Choose one
+unresolved question about the Black Sea lights of 1927. Treat open PRs
+as work in progress and verify the current status on GitHub when possible.
 Check LOG.md, SOURCES.md and the study registers first. Check open issues
 and pull requests separately. If offline, use the local evidence, list
 what you could not check and flag possible overlap for later review.
