@@ -18,9 +18,19 @@ Read down the first two columns together. Each place name starts level with a ti
 | Yevpatoria lighthouse | `1 год 40 хв*`, `2 год 48 хв` | 598.26, 609.06 |
 | No repeated place name, one interval across two lines | `1 год 00 хв — 3 год 00 хв` | 630.66, 641.46 |
 
-The question mark belongs to the main shock. The note says its time was unspecified in the cited account. The Lukull place name starts beside 00:43. Three more times follow at 10.8-point intervals. The gap from the second 03:41 to the Yevpatoria heading is twice that spacing.
+The question mark follows 00:17 in the first row. The Lukull place name starts beside 00:43. Three more times follow at 10.8-point intervals. The gap from the second 03:41 to the Yevpatoria heading is twice that spacing.
 
 **Where this method fails.** The Sevastopol descriptions continue for three lines below the first 03:41. The 520 m height and one nautical mile width are above the gap before Lukull. Their position does not tell us which minute to choose. One description of 500 m by 2 km accompanies the four Lukull times. Assigning a separate size to each flash would require more evidence.
+
+## The time of the main shock
+
+The [first row on p. 65](https://jnas.nbuv.gov.ua/j-pdf/gikkso_2024_20_1_8.pdf#page=3) puts the triple flash at `0 год 17 хв (?)`. The note says Dvoychenko mentions the main shock without giving a time. That holds for his paragraph about the light. Three passages in his 1928 article show why the distinction matters.
+
+- [Col. 527](https://djvu.online/jpg1/l/y/L/lyL8YWrd7EEmr/010.webp) places the earthquake on the night of 11–12 September 1927, `0 часов 15—17 мин.`
+- [Col. 531](https://djvu.online/jpg1/l/y/L/lyL8YWrd7EEmr/012.webp) gives `0 ч. 17 м.` (**00:17**) for the main shock in Sevastopol. Dvoychenko cautions that the comparison between towns depends on the observers’ clocks.
+- [Col. 534](https://djvu.online/jpg1/l/y/L/lyL8YWrd7EEmr/013.webp) places the triple flash at the main shock without giving a separate clock reading for the light. The nine later readings form a separate list.
+
+[Rybak et al., p. 66](https://jnas.nbuv.gov.ua/j-pdf/gikkso_2024_20_1_8.pdf#page=4) date the strongest shock to `11 вересня о 22 годині 25 хвилин` (**11 September, 22:25**). Their table is headed 12 September. The passages give no basis for converting 22:25 to 00:17 or for applying an offset to the station times. We keep both shock times outside the nine-reading comparison. The 1928 shock time could explain the tentative 00:17 in the table, but the authors do not say how they chose that minute.
 
 ## Three readings in one article
 
@@ -52,7 +62,7 @@ This is the pattern of [ML1's P02+P04 calculation](../minute-lineage/result.md#e
 
 ## Reproduce the page check
 
-For an independent reading, give a new reader only page 3 of the PDF. Ask them to mark each block's start and end, uncertainties and unmatched descriptions before showing the comparison. The lead AI reader and two additional AI readers agreed on the disputed station assignments. They had prior exposure to the proposed readings. No blind human review has been recorded.
+For an independent reading, give a new reader only page 3 of the PDF. Ask them to mark each block's start and end, uncertainties and unmatched descriptions before showing the comparison. The three initial AI readers had seen the proposed readings. In a separate review on 23 December 2026, two new AI readers each received only the page image. Both placed 03:32 at Sevastopol and 03:31 at Lukull. Both declined to assign the 520 m description to a particular minute from alignment alone. This checks the reading of one publication. A blind human reading is still pending.
 
 The [Vernadsky National Library of Ukraine copy](https://jnas.nbuv.gov.ua/j-pdf/gikkso_2024_20_1_8.pdf) has 14 pages, printed pp. 63–76, 891,763 bytes. Two downloads with TLS certificate verification gave the [same SHA-256 as L1](../lukull-first/pages.md#retrieval-and-display). This supplies a trusted way to obtain the same file. It adds no independent witness.
 
