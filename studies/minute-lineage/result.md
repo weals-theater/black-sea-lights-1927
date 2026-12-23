@@ -2,26 +2,40 @@
 
 ML1 · 23 December 2026 · [Exploratory plan](plan.md) · [Archive search](records.md) · [Source register](../../SOURCES.md)
 
-**A fixed one-minute change to the printed labels fails at Cape Lukull.** Only the first of four comparable labels changes between the 1928 list and the 2024 table. The other puzzle, 03:31 versus 03:32, occurs even within the prose of a single article. We can trace the later wording more confidently than we can identify who first changed either digit.
+**If [L1's grouping of the 2024 table](../lukull-first/result.md) is correct, only the first of four Lukull times changes from the 1928 list.** The differences of **+1, 0, 0, 0 minutes** rule out a uniform one-minute shift of the printed times under that grouping. The 2024 article also gives both 03:31 and 03:32 in its prose. That conflict stands regardless of the table layout. The origin of each variant remains unknown.
 
 ## Follow the two readings separately
 
-[CV1](../clock-variants/result.md) traced the paired 03:32 reading. [L1](../lukull-first/result.md) checked the first cape minute against page images. ML1 tests the two variants together, compares the wording behind 03:32 and identifies [two files covering the night](records.md) where the transmission of reports might be checked. No new watch record has been authenticated.
+[CV1](../clock-variants/result.md) traced the paired 03:32 reading. [L1](../lukull-first/result.md) checked the first cape minute against page images. ML1 tests the two variants together and compares the wording behind 03:32. [Dvoychenko's account of the 05:00 boat dispatch](records.md#the-boat-sent-from-sevastopol-at-0500) helps narrow the search in two naval files covering the night. No new watch record has been authenticated.
 
 | Passage | Date in context | What it assigns to each place |
 |---|---|---|
 | [P1928, col. 534](https://djvu.online/jpg1/l/y/L/lyL8YWrd7EEmr/013.webp) | Night of 11–12 September in [col. 527](https://djvu.online/jpg1/l/y/L/lyL8YWrd7EEmr/010.webp). No date beside the list. | Sevastopol 03:23, **03:31**, 03:41. Lukull **00:42**, 03:17, **03:31**, 03:41. Yevpatoria 02:48, 03:15. |
 | [B1994, p. 12](https://djvu.online/jpg1/b/G/O/bGODRDvPAfOy6/013.webp), [K1998](https://ruskline.ru/monitoring_smi/1998/09/01/katastrofa_chernogo_morya), [N2002, p. 17](https://priroda.ras.ru/pdf/2002-09.pdf#page=18) | B dates the shock to 11 September 1927. K introduces 1927. N gives 12 September 1927. | All three give Lukull **00:42**, Yevpatoria 02:48, Sevastopol **03:31**, Lukull 03:41. The last two times each belong to one site in these excerpts. |
 | [S2021, p. 9](https://www.researchgate.net/publication/359830266_FIRE_GAS_PLUMES_DURING_THE_1927_YALTA_EARTHQUAKES) | 12 September | Earliest paired **03:32** and 03:41 found here for Sevastopol and Lukull. Reference 45 on Mitin's work leads to B1994. Its four-entry summary lacks this pair. |
-| [R2024, p. 65](https://gpimo.nas.gov.ua/sites/default/files/2024-1_63-76.pdf#page=3) | 12 September 1927 in caption | Earliest **00:43** found here. Lukull continues with 03:17, 03:31, 03:41 per [L1's image check](../lukull-first/pages.md). The extracted table also contains 03:32. Its assignment to Sevastopol is a scenario below. |
+| [R2024, p. 65](https://gpimo.nas.gov.ua/sites/default/files/2024-1_63-76.pdf#page=3) | 12 September 1927 in caption | Earliest **00:43** found here. L1 groups 00:43, 03:17, 03:31 and 03:41 under Lukull. The extracted table also contains 03:32. We test its assignment to Sevastopol as a hypothesis. |
 | R2024, [p. 66](https://gpimo.nas.gov.ua/sites/default/files/2024-1_63-76.pdf#page=4) and [p. 70](https://gpimo.nas.gov.ua/sites/default/files/2024-1_63-76.pdf#page=8) | 12 September in both passages | Both sites share **03:32** and 03:41 on p. 66, **03:31** and 03:41 on p. 70. This conflict survives any interpretation of the table layout. |
 | K2025, [p. 36](https://journals.uran.ua/geofizicheskiy/article/download/320991/313534#page=6) and [p. 39](https://journals.uran.ua/geofizicheskiy/article/download/320991/313534#page=9) | 12 September on p. 36, **2 September 1927** on p. 39 | **03:32** and 03:41, then **03:31** and 03:41. Retain the date conflict. |
 
-The table renders times as HH:MM. See [CV1 entries V01–04, V12–15, V17 and V19](../clock-variants/variants.csv) and [L1's first-minute readings](../lukull-first/result.md) for the original forms. ML1 checked images of P1928 and B1994. For R2024 we could independently read only indexed text and relied on L1 for the cape block. The earlier review status in the registers is preserved.
+The table renders times as HH:MM. See [CV1 entries V01–04, V12–15, V17 and V19](../clock-variants/variants.csv) and [L1's first-minute readings](../lukull-first/result.md) for the original forms. ML1 checked images of P1928 and B1994. The earlier review status in the registers is preserved.
+
+**Layout limitation.** The indexed text of R2024 p. 65 preserves the sequence of times but separates it from the places and descriptions. [L1's two readers](../lukull-first/pages.md) used the same page image from a PDF obtained without certificate verification. We could not independently verify the row boundaries against a trusted page image. That check is still needed before assigning individual times or dimensions to posts.
 
 ### Why 00:43 needs a separate source check
 
-R2024 credits P1928 in the table heading. The successive cape differences in minutes are **+1, 0, 0, 0**. The table also contains widths of 1.5 and 1 nautical mile as in B1994 and K1998, where P1928 gives an overall estimate up to 2 km. A group of over 20 at Yevpatoria watching from 01:00 to 03:00 resembles the [October account in col. 535](https://djvu.online/jpg1/l/y/L/lyL8YWrd7EEmr/014.webp). The table omits the 03:15 label. These differences suggest compilation. They cannot tell us whether 43 arose in transcription, editing or a different record.
+R2024 credits P1928 in its table heading. [Dvoychenko, col. 534](https://djvu.online/jpg1/l/y/L/lyL8YWrd7EEmr/013.webp) gives visual estimates of up to 500 m high and 2 km wide for the flashes collectively. Later descriptions overlap only in part. The following dimensions retain the published units and approximations.
+
+| Source | Height × width | What can be assigned |
+|---|---|---|
+| [B1994, p. 12](https://djvu.online/jpg1/b/G/O/bGODRDvPAfOy6/013.webp) | 500 m × 1.5 nautical miles | Sevastopol, 03:31 |
+| B1994, same paragraph | 500 m × 1 mile | Lukull, 03:41. The type of mile is unspecified here. |
+| [K1998](https://ruskline.ru/monitoring_smi/1998/09/01/katastrofa_chernogo_morya) | 500 m × 1.5 nautical miles | Sevastopol, 03:31 |
+| K1998, same passage | 500 m × **about** 1 nautical mile | Lukull, 03:41 |
+| [N2002, p. 17](https://priroda.ras.ru/pdf/2002-09.pdf#page=18) | 500 m × 2.7 km | Sevastopol, 03:31 |
+| N2002, same passage | About 500 m × about 1.8 km | Lukull, 03:41 |
+| [R2024, p. 65](https://gpimo.nas.gov.ua/sites/default/files/2024-1_63-76.pdf#page=3) | 500 m × 1.5 nautical miles, **520 m × 1 nautical mile**, 500 m × 2 km | Three descriptions in text order. Their times and sites remain unassigned here. |
+
+The 520 m figure cannot establish a change from 500 m for the same observation. The indexed table also lacks 03:15. The group of over 20 at Yevpatoria watching from 01:00 to 03:00 in [R2024, p. 66](https://gpimo.nas.gov.ua/sites/default/files/2024-1_63-76.pdf#page=4) resembles the [October account in P1928, col. 535](https://djvu.online/jpg1/l/y/L/lyL8YWrd7EEmr/014.webp). These differences suggest compilation. They cannot tell us whether 43 arose in transcription, editing or a different record.
 
 ### Why the later 03:32 passages count together
 
