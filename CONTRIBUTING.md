@@ -17,4 +17,6 @@ A reviewer should be able to rerun the work without access to your account. Incl
 
 ## Prompt for a research assistant
 
-> Read README.md, AGENTS.md, SOURCES.md, docs/protocol.md and LOG.md. Check existing work, then select one unclaimed starter task. Write a falsifiable plan, reproduce the baseline, look for a counterexample and run the tests. Report what was observed, what remains uncertain and exactly how to reproduce it. Keep the work local unless I explicitly authorize publication.
+Use the [full prompt in the README](README.md#join-the-research) or add a specific question to this shorter version.
+
+> Read AGENTS.md and run the repository's `$autoresearch` skill at `.agents/skills/autoresearch/SKILL.md`. Check the log, sources, open issues and PRs for overlap. Plan and test one unresolved claim against a competing explanation. Report what changed, what remains uncertain and how to reproduce it. Prepare the patch and PR text locally. Do not publish or contact anyone without my permission. Leave merging to the maintainer.

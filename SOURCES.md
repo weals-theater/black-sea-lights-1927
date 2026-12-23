@@ -22,6 +22,14 @@ P. A. Dvoychenko, [The Black Sea Earthquakes of 1927 in Crimea](https://djvu.onl
 
 Only P1928 contributes rows to the current computation. No original station logs have been authenticated here. Explanations involving gases remain interpretations in the cited literature. The table cannot identify a substance.
 
+## Autoresearch method
+
+The [project skill](.agents/skills/autoresearch/SKILL.md) adapts [Denis Shiryaev and the whales2human contributors' workflow](https://github.com/DenisSergeevitch/whales2human/blob/a8c3f0ae4f0cbef13f5ea736eded78bdc54014d2/.agents/skills/autoresearch/SKILL.md) and their [Classic loop](https://github.com/DenisSergeevitch/whales2human/blob/a8c3f0ae4f0cbef13f5ea736eded78bdc54014d2/.agents/skills/autoresearch/references/commands/classic.md). Their starting point was [Udit Goenka's Autoresearch Classic v2.2.2](https://github.com/uditgoenka/autoresearch/blob/050e30dc4ba0974b03f2873111b9901ec3211390/.agents/skills/autoresearch/autoresearch.md). See the [MIT notices](.agents/skills/autoresearch/LICENSE). These are method credits. The historical evidence comes from the publications below and the P1928 list above.
+
+## AR1 · Moving light and observer attribution
+
+[Passage comparison](studies/moving-light/result.md) · Exploratory search on 23 December 2026. Reuses [CV1's witness and interval records](studies/clock-variants/sources.md). The pilot links P1928 col. 535, N2002 p. 17, R2024 pp. 65–66, 70 and 73, and K2025 p. 39 to the specific assertions checked. It adds no rows to the seed.
+
 ## CV1 · 21 December 2026
 
 The [passage register](studies/clock-variants/variants.csv) records exact labels and the [source notes](studies/clock-variants/sources.md) give the corresponding pages, links and limitations. The [P1928 register](studies/clock-variants/witnesses.csv) separates the nine rows from the surrounding reports. CV1 inspected the published images of K2025 pp. 36, 39 and 46. CV1 left the P1928 list and R2024 table for image review. [L1](studies/lukull-first/result.md) subsequently checked the pages for the first Cape Lukull entry.

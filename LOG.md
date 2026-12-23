@@ -4,6 +4,10 @@
 
 The first release defines the research question, records sources and includes a runnable check with tests. The initial example is documented in [README.md](README.md). No new research claim has been confirmed.
 
+## Autoresearch pilot
+
+**2026-12-23 · AR1 · Moving light and observer attribution.** [Plan](studies/moving-light/plan.md) · [Evidence and controls](studies/moving-light/result.md). The [local skill](.agents/skills/autoresearch/SKILL.md) traced the 01:40 and 03:40 descriptions. The inspected passages do not establish a shared witness or event. Two register rows refer to the same figure caption.
+
 ## Study register
 
 Add one dated entry per study. Preserve links to earlier plans and corrections. Use the [study form](docs/study-template.md).
