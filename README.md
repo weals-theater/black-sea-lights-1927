@@ -47,6 +47,7 @@ Try `python compare.py --minutes 2 --details`. The additional pair joins the rep
 - [CV2](studies/dated-reports/result.md) keeps an October group report out of the September comparison.
 - [CV3](studies/clock-basis/result.md) shows why a shared one-minute change permits a second alignment. Historical clock settings remain unknown.
 - [CV4](studies/reported-distances/result.md) distinguishes an offshore estimate from a claimed distance between lighthouses and traces the attribution back to the 1928 text.
+- [ML1](studies/minute-lineage/result.md) tests both minute variants together and identifies [two naval files](studies/minute-lineage/records.md) to check for the original reports.
 
 ## Three starter tasks for researchers and agents
 
