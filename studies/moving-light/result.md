@@ -2,7 +2,7 @@
 
 AR1 · 23 December 2026 · [Exploratory plan](plan.md) · [Search procedure](../../.agents/skills/autoresearch/SKILL.md)
 
-**Unresolved.** Dvoychenko names Golubkov of the Omega estate. A later article explicitly names Yevpatoria lighthouse. None of the inspected passages identifies Golubkov as the observer there. The 03:40 description has a similar direction of motion, but no document checked joins it to the 01:40 account.
+**Unresolved.** Dvoychenko names Golubkov of the Omega estate. A later article explicitly names Yevpatoria lighthouse. None of the inspected passages identifies Golubkov as the observer there. The 03:40 and 01:40 descriptions share details, but the texts checked do not explicitly identify them as the same observation.
 
 ## What the search returned
 
@@ -27,6 +27,15 @@ The [witness register](../clock-variants/witnesses.csv) already includes the clo
 | AR1-C · [R2024, p. 73, Fig. 7](https://gpimo.nas.gov.ua/sites/default/files/2024-1_63-76.pdf#page=11) | `12 вересня`, `3 год 30 хв — 3 год 40 хв` | Control. A window describing the largest phenomenon in a caption about Lukull and Sevastopol. The closing minute is not a second point observation. |
 
 The [R2024 table, p. 65](https://gpimo.nas.gov.ua/sites/default/files/2024-1_63-76.pdf#page=3) credits Dvoychenko. Its footnote mentions two-kilometre flashes and cites Nikonov. [References 5 and 10](https://gpimo.nas.gov.ua/sites/default/files/2024-1_63-76.pdf#page=12) identify those publications. We used the prose for the station attribution because the indexed table loses row alignment. One article supplies both AR1-R1 and AR1-R2. The two passages cannot establish independent testimony.
+
+## What the archive references establish
+
+Review on 23 December 2026 added two citation checks outside the five motion passages. [P1928, col. 534](https://djvu.online/file/lyL8YWrd7EEmr) introduces later flashes reported from many points. The stronger wording about all western lighthouses appears in [R2024, p. 66](https://gpimo.nas.gov.ua/sites/default/files/2024-1_63-76.pdf#page=4) and [K2025, p. 36](https://journals.uran.ua/geofizicheskiy/article/download/320991/313534#page=6). Both credit L. I. Mitin with studying lighthouse records. They cite different books.
+
+- **R2024, reference 20.** The [journal bibliography](https://gpimo.nas.gov.ua/uk/node/1233) identifies Shnyukov, Mitin and Shchiptsov, *Dangerous Black Sea* (2011). Searching the title, authors and ISBN 978-966-171-467-9 reached [catalogue entry 16714](https://www.ukrbook.net/litopys/Knigki/2012/Lk_21_2012.pdf#page=67). The relevant pages remain unverified. The archive reference concerns the sequence of flashes. It supplies no named observer for the cloud.
+- **K2025, [bibliography, p. 48](https://journals.uran.ua/geofizicheskiy/article/download/320991/313534#page=18).** [Shnyukov, Mitin and Tsemko, *Disasters in the Black Sea* (1994), pp. 12–13](https://djvu.online/file/bGODRDvPAfOy6) give four readings in the section on explosions. In the digitized text the Yevpatoria lighthouse entry is `2ч48мин`. The list contains neither Golubkov nor 01:40. The reference to Skvortsov's report follows this list and introduces the subsequent voyage. The absence of a name in this summary cannot settle what appeared in a station log.
+
+The two later discussions also share an explanation involving ignition in the north and a southward progression of fire. Both then discuss 03:31 and 03:41. The Rybak citation on [K2025, p. 39](https://journals.uran.ua/geofizicheskiy/article/download/320991/313534#page=9) occurs in that following discussion. Attributing 03:40 to Rybak on that basis would overstate the citation. Count the accounts as potentially dependent.
 
 Two hours separate the written labels. The texts do not establish a common clock basis, a conversion, an editorial error or two distinct physical events. No original log was checked. A signed, dated report identifying Golubkov's observing location or matching message numbers could change the conclusion. The boat dispatch, interval, October group and nine seed mentions stay outside the five passages. No seed data changed.
 

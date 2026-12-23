@@ -3,6 +3,7 @@ import argparse
 import csv
 from pathlib import Path
 import re
+import sys
 
 ROOT = Path(__file__).resolve().parents[4]
 
@@ -19,7 +20,7 @@ REGISTERS = (
      "date_in_text", "type", "printed_time_or_phrase"),
 )
 LABEL = re.compile(
-    r"(?<![\d.:])([01]?\d|2[0-3])\s*(?:[.:]|ч(?:аса|асов)?\.?|год\.?)\s*"
+    r"(?<![\d.:])([01]?\d|2[0-3])\s*(?:[.:]|ч(?:аса|асов)?\.?(?:\s+и)?|год\.?)\s*"
     r"([0-5]\d)(?!\d|[.:]\d)(?:\s*([ap])\.?m\.?)?", re.IGNORECASE
 )
 
@@ -40,8 +41,11 @@ def search(wanted):
         with (ROOT / path).open(encoding="utf-8-sig", newline="") as stream:
             for row in csv.DictReader(stream):
                 if wanted.intersection(labels(row[raw])):
+                    notes = [row[field] for field in ("date_scope", "status", "reading_note")
+                             if row.get(field)]
                     yield (path, row[key], row.get(source, ""), row[locator],
-                           row.get(date, "date not recorded in register"), row[context], row[raw])
+                           row.get(date, "date not recorded in register"), *notes,
+                           row[context], row[raw])
 
 
 def main():
@@ -60,4 +64,6 @@ def main():
 
 
 if __name__ == "__main__":
+    # Keep multilingual labels intact when piped to a file on older systems.
+    sys.stdout.reconfigure(encoding="utf-8")
     main()

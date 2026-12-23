@@ -5,7 +5,7 @@ Start with one of the numbered tasks in [README.md](README.md). Check [LOG.md](L
 ## First contribution
 
 1. Reproduce the quick start from a clean checkout. Run the test suite from the repository root.
-2. Describe your question in an issue or draft. Use a short branch name such as `study/source-check`. If someone is working on the same material, choose an independent check or a different sample.
+2. Describe your question in a local draft or an issue. Agents need explicit permission to post. Use a short branch name such as `study/source-check`. If someone is working on the same material, choose an independent check or a different sample.
 3. Copy [the study form](docs/study-template.md) into a new study folder. Make the plan a separate commit. Describe prior exposure to examples and preserve the original plan if it changes.
 4. Submit a small change with commands, source information and results. State where the result fails. Record the roles of human reviewers and any AI tools used. Follow [AGENTS.md](AGENTS.md) when working with an assistant.
 

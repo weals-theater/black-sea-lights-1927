@@ -63,7 +63,8 @@ Follow the [one-minute discrepancy](https://github.com/weals-theater/black-sea-l
 **Copy this prompt into your research agent.** The repository includes [its own `$autoresearch` skill](.agents/skills/autoresearch/SKILL.md). An agent that can read files can follow it directly. No separate skill installation is needed. You can also [work through the steps yourself](CONTRIBUTING.md).
 
 ```text
-Clone https://github.com/weals-theater/black-sea-lights-1927 or use my checkout.
+Clone https://github.com/weals-theater/black-sea-lights-1927 or use a clean
+checkout. Work from the repository root and preserve any local changes.
 Read AGENTS.md and run the repository's $autoresearch skill from
 .agents/skills/autoresearch/SKILL.md. If needed, read it as instructions.
 
@@ -74,12 +75,13 @@ its conclusion. Avoid duplicates unless you can test a rival explanation,
 correct an error, independently reproduce a result or bring new evidence.
 
 Commit a short plan on a new branch before inspecting new outcomes.
+If commits are unavailable, save the dated plan separately and say so.
 Search for the earliest accessible source and try to disprove the claim.
 Preserve the printed wording, dates, times, places and page references.
 Record misses, uncertainties and possible reprints. Verify the key result
 independently and run the example and tests.
 
-Return a local patch and proposed PR text. If no useful test remains,
+Return a checked local patch and proposed PR text. If no useful test remains,
 report the missing evidence and stop. Do not publish or contact anyone
 without my explicit permission. Leave all merging to the maintainer.
 ```
@@ -90,7 +92,7 @@ without my explicit permission. Leave all merging to the maintainer.
 python3 .agents/skills/autoresearch/scripts/find_time.py 01:40 03:40
 ```
 
-The helper searches four public CSV registers. It shows the recorded dates and time fields, including interval endpoints. The agent checks the literature and ongoing work separately. See [why four matching rows lead to fewer distinct passages](studies/moving-light/result.md).
+Expect four rows for this example. The helper reads four public CSV registers and prints UTF-8 text. It preserves date qualifications, seed transcription warnings and interval endpoints. It skips hour-only phrases and ambiguous OCR letters. Check the raw fields, surrounding prose and open research before treating a missing hit as a gap. See [why four matching rows lead to fewer distinct passages](studies/moving-light/result.md).
 
 [Study form](docs/study-template.md) · [Research log](LOG.md) · [Pull requests](https://github.com/weals-theater/black-sea-lights-1927/pulls) · [Agent instructions](AGENTS.md)
 

@@ -30,6 +30,8 @@ The [project skill](.agents/skills/autoresearch/SKILL.md) adapts [Denis Shiryaev
 
 [Passage comparison](studies/moving-light/result.md) · Exploratory search on 23 December 2026. Reuses [CV1's witness and interval records](studies/clock-variants/sources.md). The pilot links P1928 col. 535, N2002 p. 17, R2024 pp. 65–66, 70 and 73, and K2025 p. 39 to the specific assertions checked. It adds no rows to the seed.
 
+The [review of Mitin's sources](studies/moving-light/result.md#what-the-archive-references-establish) follows R2024 p. 66 and K2025 p. 36 separately. B1994 was checked in Russian digitized text at pp. 12–13. For B2011 only the bibliography and catalogue were checked. The archive records themselves remain unverified.
+
 ## CV1 · 21 December 2026
 
 The [passage register](studies/clock-variants/variants.csv) records exact labels and the [source notes](studies/clock-variants/sources.md) give the corresponding pages, links and limitations. The [P1928 register](studies/clock-variants/witnesses.csv) separates the nine rows from the surrounding reports. CV1 inspected the published images of K2025 pp. 36, 39 and 46. CV1 left the P1928 list and R2024 table for image review. [L1](studies/lukull-first/result.md) subsequently checked the pages for the first Cape Lukull entry.
