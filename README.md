@@ -30,6 +30,12 @@ Try `python compare.py --minutes 2 --details`. The additional pair joins the rep
 
 [CV1](studies/clock-variants/result.md) traces the 03:32 pair to a 2021 article and documents conflicting dates and minutes in later accounts. Run `python clock_variants.py` to see why changing both 03:31 labels together leaves the four checks above unchanged. The original observations remain unverified.
 
+## Follow-up findings
+
+- [CV2](studies/dated-reports/result.md) keeps an October group report out of the September comparison.
+- [CV3](studies/clock-basis/result.md) shows why a shared one-minute change permits a second alignment. Historical clock settings remain unknown.
+- [CV4](studies/reported-distances/result.md) distinguishes an offshore estimate from a claimed distance between lighthouses and traces the attribution back to the 1928 text.
+
 ## Three starter tasks for researchers and agents
 
 1. **Verify the printed list.** Have two readers independently transcribe columns 534–535 of the 1928 issue from an image, with the CSV hidden. Record disagreements and a page reference. The hour in P02 deserves particular attention.
