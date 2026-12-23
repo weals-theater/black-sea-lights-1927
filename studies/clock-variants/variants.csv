@@ -1,0 +1,20 @@
+id,publication,locator,language,date_as_given_english,reading_as_given,scope,sevastopol_hm,lukull_hm,clock_basis,scan_checked,interpretation
+V01,P1928,cols 534–535,ru,no local date in list,Зч. 31 м. / 3 ч. 41 м. | 3 ч. 31 м. / 3 ч. 41 м.,paired list,03:31 03:41,03:31 03:41,unknown,no,Hour at P02 is provisional. List order crosswalk in witnesses.csv.
+V02,B1994,p. 12,ru,11 September 1927 applies to shock,3ч31мин | Зч41мин,partial,03:31,03:41,unknown,no,One label per site here. Precedes the quoted report.
+V03,K1998,paragraph after report introduction,ru,1927 in introduction,3 ч. 31 мин. | 3 ч. 41 мин.,partial,03:31,03:41,unknown,no,Similar four-entry extract. Original unseen.
+V04,N2002,pp. 16–17 ref 5,ru,12 September 1927,03 ч 31 мин | 03 ч 41 мин,partial,03:31,03:41,unknown,no,Via Kalenkin 1999.
+V05,DE,Varna 2004 earthquake paragraph,en,11 September 1927 context,3.31 p.m.,outside window,15:31,unknown,unknown,no,Preserve p.m. Lukula mentioned without time.
+V06,DR,Varna 2008 p. 39,ru,11.09.1927,3 ч. и 31 мин. | 3 ч. и 11 мин.,partial,03:31,03:11,unknown,no,Explicit B1994 attribution. Text-layer difference unresolved.
+V07,G2009,p. 85 near Fig. 4,ru,11 September 1927 applies to shock,3 часа 31 мин.,single site,03:31,unknown,unknown,no,No matching pair in passage.
+V08,U2010,paragraph following sunset description,ru,night of 11 to 12 September 1927,3 часа 31 мин.,single site,03:31,unknown,unknown,no,Popular account. Reposted news article.
+V09,A2012,p. 114,ru,night of 11 to 12 September 1927,3 часа 30 минут,single site,03:30,unknown,unknown,no,Similar description to U2010. Rounding and dependence unresolved.
+V10,BG2012,p. 162,bg,11 September 1927 context,3 ч. 31 мин. | 3 ч. 11 мин.,partial,03:31,03:11,unknown,no,Related to DR. Common author.
+V11,Y2017,p. 41,ru,11 September 1927 applies to shock,03:31,single site,03:31,unknown,unknown,no,Partial account close to G2009.
+V12,S2021,p. 9,uk,12 September,3 год 32 хв / 3 год 41 хв,paired prose,03:32 03:41,03:32 03:41,unknown,no,Both places explicitly matched.
+V13,R2024,p. 65 table,uk,12 September 1927 caption,3 год 32 хв / 3 год 41 хв | 3 год 31 хв / 3 год 41 хв,flattened table,unknown,unknown,unknown,no,Two apparent groups in text order. Site mapping withheld until image check.
+V14,R2024,p. 66,uk,12 September,3 год 32 хв / 3 год 41 хв,paired prose,03:32 03:41,03:32 03:41,unknown,no,Explicit pair in comparison.
+V15,R2024,p. 70,uk,12 September,3 год 31 хв / 3 год 41 хв,paired prose,03:31 03:41,03:31 03:41,unknown,no,Both sites cited in explanatory discussion.
+V16,R2024,p. 73 Fig. 7,uk,12 September,3 год 30 хв — 3 год 40 хв,interval,unknown,unknown,unknown,no,One interval for the largest phenomenon. Do not split into two sightings.
+V17,K2025,p. 36 right,en,September 12,3:32 a.m. and 3:41 a.m.,paired prose,03:32 03:41,03:32 03:41,unknown,yes,Station comparison.
+V18,K2025,p. 39 left,en,"September 12, 1927",3:40 am,separate description,unknown,unknown,unknown,yes,Migrating phenomenon in explanatory discussion.
+V19,K2025,p. 39 right,en,"September 2, 1927",3:31 am (and 3:41 am),date conflict,03:31 03:41,03:31 03:41,unknown,yes,Keep conflicting day. No repair or pooling.

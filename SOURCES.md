@@ -22,6 +22,22 @@ P. A. Dvoychenko, [The Black Sea Earthquakes of 1927 in Crimea](https://djvu.onl
 
 Only P1928 contributes rows to the current computation. No original station logs have been authenticated here. Explanations involving gases remain interpretations in the cited literature. The table cannot identify a substance.
 
+## CV1 · 21 December 2026
+
+The [passage register](studies/clock-variants/variants.csv) records exact labels and the [source notes](studies/clock-variants/sources.md) give the corresponding pages, links and limitations. The [P1928 register](studies/clock-variants/witnesses.csv) separates the nine rows from the surrounding reports. CV1 inspected the published images of K2025 pp. 36, 39 and 46. CV1 left the P1928 list and R2024 table for image review. [L1](studies/lukull-first/result.md) subsequently checked the pages for the first Cape Lukull entry.
+
+## CV2 · 21 December 2026
+
+[CV2 source notes](studies/dated-reports/sources.md) add the 2014 conference abstract, chart and edition leads, October counterexamples, and links to each passage family. The [ledger](studies/dated-reports/passages.csv) records the distinction between a date in a sentence and a date inherited from a caption. No new observation was added to the seed.
+
+## CV3 · 21 December 2026
+
+[Clock evidence and archival leads](studies/clock-basis/sources.md) distinguish civil rules, seismic times, tide charts and the printed Lukull descriptions. The desk review identifies fond R-41 as an acquisition target. No recorded clock was corrected.
+
+## CV4 · 21 December 2026
+
+[Distance passages](studies/reported-distances/sources.md) add S. P. Popov's separate 1928 article, the 1969 chapter check, two EMBLAS editions, unit and geographic references and a clarification of the CV1 G2009 timing note.
+
 ## L1 · Sources for the first Cape Lukull reading
 
 Accessed 22 December 2026. IDs follow [CV1](https://github.com/weals-theater/black-sea-lights-1927/pull/1) where applicable. The [study](studies/lukull-first/result.md) distinguishes image readings from text and catalogue leads.

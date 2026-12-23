@@ -1,0 +1,22 @@
+id,source,locator,place,date_in_text,date_scope,printed_time_or_phrase,duration_or_group,type,review
+Y01,P1928,col. 534,Yevpatoria,unknown,September context,2 ч. 48 м. / 3 ч. 15 м.,unknown,points,OCR
+Y02,P1928,col. 535,Yevpatoria,October 1927,explicit,с 1 ч. до 3 ч. ночи,over 20 people,window,OCR
+Y03,SK1928,opening paragraph,Yevpatoria,12 September,direct date of incoming reports,early morning,unknown,summary,web text
+Y04,B1994,p. 12,Yevpatoria,unknown,September context,2ч48мин,unknown,point,OCR
+Y05,N2002,pp. 16–17,Yevpatoria,October,explicit,approximately 03:00,one hour,start and duration,interleaved text
+Y06,G2009,p. 85,Yevpatoria,October,explicit,from 03:00,one hour,start and duration,PDF text
+Y07,Y2017,p. 42,Yevpatoria,October,explicit,from 03:00,one hour,start and duration,PDF text
+Y08,S2021,p. 11,near Yevpatoria,October,explicit,unknown,more than two hours,duration,web text
+Y09,R2024,p. 65,Yevpatoria candidate,12 September 1927,caption only,1 год 00 хв — 3 год 00 хв,two hours and over 20 people in table,window,flattened table
+Y10,R2024,p. 66,Yevpatoria,unknown,undated sentence,з 1 до 3 год ночі,over 20 people,window,PDF text
+Y11,K2025,p. 37,from Yevpatoria,October,explicit,unknown,more than two hours,duration,PDF text
+Y12,K2025,p. 40,south of Yevpatoria,October,explicit,unknown,two hours,duration,PDF text
+S01,P1928,col. 535,Sudak toward Uskut,4/X,explicit,в начале 23 ч. / около 22 ч. 40 м. / 23 ч. 15 м.,over an hour of repeated flashes,sequence,OCR
+S02,N2002,pp. 16–17,Sudak toward Uskut,4 October,explicit,в начале 23 ч / около 22 ч 40 мин / 23 ч 15 мин,unknown,sequence,PDF text
+S03,G2009,pp. 85–86,near Pryvitne,4 October,explicit,23.30,unknown,pale strip onset,PDF text
+S04,D2014,abstract paragraphs 2–3,Sudak and Yalta,12 September 1927,same night as preceding passage,unknown,over an hour locally,summary,web text
+S05,Y2017,p. 42,near Pryvitne,4 October,explicit,23:30,unknown,pale strip onset,PDF text
+S06,S2021,p. 10,Sudak toward Uskut,4 October,explicit,на початку 23 год / близько 22 год 40 хв / 23 год 15 хв,over an hour of repeated flashes,sequence,web text
+S07,K2025,p. 38,Sudak toward Uskut,4 October,explicit in context,11 p.m. / about 10:40 p.m. / 11:15 p.m.,over an hour of repeated flashes,sequence,PDF image
+M01,SK1928,chart 1 referenced at printed p. 52,offshore survey,unknown,September context,unknown,unknown,location,web text only
+M02,R2024,Fig. 7 p. 73,Sevastopol and Cape Lukull,12 September,explicit,3 год 30 хв — 3 год 40 хв,unknown,window,PDF text
